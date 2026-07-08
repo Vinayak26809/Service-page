@@ -96,7 +96,7 @@
         .hero {
             position: relative;
             height: 650px;
-            background:  url('../Group.jpeg') center/cover no-repeat;
+            background:  url('./Group.jpeg') center/cover no-repeat;
             display: flex;
             align-items: center;
             color: white;
